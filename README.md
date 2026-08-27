@@ -1,1 +1,1 @@
-# haskellsetsolver
+# haskellsatsolver
